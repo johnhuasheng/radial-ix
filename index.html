@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>RADIAL IX — 九缸星形航空发动机 | ENGINEERING IN MOTION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%23080A0C' stroke='%23DFA84C' stroke-width='2.5'/%3E%3Ccircle cx='32' cy='32' r='10' fill='none' stroke='%23E8E9EB' stroke-width='2'/%3E%3Cg stroke='%23DFA84C' stroke-width='3' stroke-linecap='round'%3E%3Cline x1='32' y1='6' x2='32' y2='18'/%3E%3Cline x1='48.7' y1='12.1' x2='41' y2='21.3'/%3E%3Cline x1='57.6' y1='27.5' x2='45.8' y2='29.6'/%3E%3Cline x1='54.5' y1='45' x2='44.1' y2='39'/%3E%3Cline x1='40.9' y1='56.4' x2='36.8' y2='45.1'/%3E%3Cline x1='23.1' y1='56.4' x2='27.2' y2='45.1'/%3E%3Cline x1='9.5' y1='45' x2='19.9' y2='39'/%3E%3Cline x1='6.4' y1='27.5' x2='18.2' y2='29.6'/%3E%3Cline x1='15.3' y1='12.1' x2='23' y2='21.3'/%3E%3C/g%3E%3C/svg%3E" />
+</head>
+<body>
+  <div id="canvas-container"></div>
+  <canvas id="blueprint-overlay"></canvas>
+  <div id="ui-root"></div>
+
+  <!-- Launch Ritual / Loading Overlay -->
+  <div id="intro-overlay" class="intro-overlay">
+    <div class="intro-center">
+      <svg class="intro-emblem" viewBox="0 0 120 120" fill="none">
+        <circle cx="60" cy="60" r="54" stroke="rgba(232,233,235,0.16)" stroke-width="1"/>
+        <circle cx="60" cy="60" r="38" stroke="rgba(223,168,76,0.35)" stroke-width="1" stroke-dasharray="3 4"/>
+        <circle cx="60" cy="60" r="16" stroke="#E8E9EB" stroke-width="1.6"/>
+        <circle cx="60" cy="60" r="5" fill="#DFA84C"/>
+        <g id="intro-spokes" stroke="#DFA84C" stroke-width="2.4" stroke-linecap="round">
+          <line x1="60" y1="10" x2="60" y2="38"/>
+          <line x1="92.1" y1="21.7" x2="74.1" y2="43.1"/>
+          <line x1="109.2" y1="51.3" x2="81.7" y2="56.2"/>
+          <line x1="103.3" y1="85.0" x2="79.0" y2="71.0"/>
+          <line x1="77.1" y1="107.0" x2="67.5" y2="80.7"/>
+          <line x1="42.9" y1="107.0" x2="52.5" y2="80.7"/>
+          <line x1="16.7" y1="85.0" x2="41.0" y2="71.0"/>
+          <line x1="10.8" y1="51.3" x2="38.3" y2="56.2"/>
+          <line x1="27.9" y1="21.7" x2="45.9" y2="43.1"/>
+        </g>
+      </svg>
+      <div class="intro-kicker">MECHANICAL COLLECTION / 01</div>
+      <h1 class="intro-title">RADIAL IX</h1>
+      <div class="intro-sub">NINE-CYLINDER RADIAL ENGINE · 九缸星形航空发动机</div>
+      <div class="intro-progress-wrap">
+        <div class="intro-progress-track">
+          <div id="intro-progress-bar" class="intro-progress-bar"></div>
+        </div>
+        <div class="intro-progress-meta">
+          <span id="intro-stage-label">INITIALIZING PRECISION GEOMETRY...</span>
+          <span id="intro-progress-pct">0%</span>
+        </div>
+      </div>
+      <button id="intro-skip-btn" class="intro-skip-btn" type="button">SKIP INTRO / 跳过开场</button>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
