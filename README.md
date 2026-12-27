@@ -1,3 +1,20 @@
+# RADIAL IX 九缸星形发动机
+
+从三维视角观察九个气缸围绕曲轴的排布，跟随活塞与连杆运动理解四冲程星形航空发动机的工作节拍。
+
+[打开在线演示](https://johnhuasheng.github.io/project-gallery/play/radial-ix/) · [手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/radial-ix/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [三维实现](https://github.com/johnhuasheng/radial-ix/tree/main/src)
+- [依赖配置](https://github.com/johnhuasheng/radial-ix/blob/main/package.json)
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # RADIAL IX — 九缸星形航空发动机 | ENGINEERING IN MOTION
 
 > **机械律动之美** —— 航空博物馆级单排九缸、四冲程、风冷式星形航空活塞发动机高精密三维交互展示系统。
